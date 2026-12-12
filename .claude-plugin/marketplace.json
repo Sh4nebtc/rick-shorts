@@ -1,0 +1,13 @@
+{
+  "name": "rick-shorts-plugins",
+  "owner": {
+    "name": "Sh4nebtc"
+  },
+  "plugins": [
+    {
+      "name": "cartoon-shorts",
+      "source": "./plugins/cartoon-shorts",
+      "description": "Cartoon shorts generator skill"
+    }
+  ]
+}
